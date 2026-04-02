@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/MyApp/">
+    <file alias="ui/App.qml">C:/Users/15783/source/repos/MyDataManager/ui/App.qml</file>
+    <file alias="ui/pages/MainPage.qml">C:/Users/15783/source/repos/MyDataManager/ui/pages/MainPage.qml</file>
+    <file alias="ui/components/DataTable.qml">C:/Users/15783/source/repos/MyDataManager/ui/components/DataTable.qml</file>
+  </qresource>
+</RCC>
+

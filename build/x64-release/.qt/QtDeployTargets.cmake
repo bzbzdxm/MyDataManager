@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGET_MyApp_FILE C:/Users/15783/source/repos/MyDataManager/build/x64-release/bin/MyApp.exe)
+set(__QT_DEPLOY_TARGET_MyApp_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_MyApp_RUNTIME_DLLS C:/Qt/6.11.0/msvc2022_64/bin/Qt6QuickControls2.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6QuickTemplates2.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Quick.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6OpenGL.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6QmlMeta.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6QmlWorkerScript.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Gui.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6QmlModels.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Qml.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Network.dll;C:/Qt/6.11.0/msvc2022_64/bin/Qt6Core.dll)

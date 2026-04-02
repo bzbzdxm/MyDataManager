@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/MyApp">
+    <file alias="qmldir">C:/Users/15783/source/repos/MyDataManager/build/x64-release/MyApp/qmldir</file>
+  </qresource>
+</RCC>
+

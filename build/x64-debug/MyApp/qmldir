@@ -1,0 +1,8 @@
+module MyApp
+typeinfo MyApp.qmltypes
+prefer :/MyApp/
+App 1.0 ui/App.qml
+MainPage 1.0 ui/pages/MainPage.qml
+DataTable 1.0 ui/components/DataTable.qml
+depends QtQuick
+

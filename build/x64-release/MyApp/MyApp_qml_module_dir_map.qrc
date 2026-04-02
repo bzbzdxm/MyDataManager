@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/MyApp">C:/Users/15783/source/repos/MyDataManager/build/x64-release/MyApp</file>
+
+  </qresource>
+</RCC>

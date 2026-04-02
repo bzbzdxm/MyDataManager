@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "EventModel",
+            "lineNumber": 7,
+            "object": true,
+            "qualifiedClassName": "EventModel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractListModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "EventModel.h",
+    "outputRevision": 69
+}

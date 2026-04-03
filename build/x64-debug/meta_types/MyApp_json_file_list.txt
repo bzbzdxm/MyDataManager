@@ -1,2 +1,0 @@
-C:/Users/15783/source/repos/MyDataManager/build/x64-debug/MyApp_autogen/include/../4VYEQU4VHD/moc_UiBridge.cpp.json
-C:/Users/15783/source/repos/MyDataManager/build/x64-debug/MyApp_autogen/include/../IVK4DJNV27/moc_EventModel.cpp.json

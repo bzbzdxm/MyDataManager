@@ -6,7 +6,7 @@
 ** WARNING! All changes made in this file will be lost!
 *****************************************************************************/
 
-#include "../../../../services/UiBridge.h"
+#include "../../../../Services/UiBridge.h"
 #include <QtCore/qmetatype.h>
 
 #include <QtCore/qtmochelpers.h>

@@ -16,7 +16,7 @@
                         {
                             "codegenResult": 2,
                             "column": 19,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 2000,
                             "functionName": "text",
                             "line": 15,
                             "message": "Cannot access value for name column"

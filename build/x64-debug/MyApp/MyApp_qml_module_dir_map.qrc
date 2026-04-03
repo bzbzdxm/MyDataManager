@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/">
-    <file alias="/MyApp">C:/Users/15783/source/repos/MyDataManager/build/x64-debug/MyApp</file>
-
-  </qresource>
-</RCC>

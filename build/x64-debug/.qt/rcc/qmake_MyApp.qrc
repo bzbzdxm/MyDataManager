@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/MyApp">
-    <file alias="qmldir">C:/Users/15783/source/repos/MyDataManager/build/x64-debug/MyApp/qmldir</file>
-  </qresource>
-</RCC>
-

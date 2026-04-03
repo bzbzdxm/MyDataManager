@@ -1,16 +1,25 @@
+// ui/pages/MainPage.qml
 import QtQuick
 import QtQuick.Controls
-import MyApp
+import "../components"
 
 Column {
     anchors.fill: parent
+    spacing: 4
 
-    Button {
-        text: "刷新"
-        onClicked: uiBridge.refresh()
+    TopBar {
+        onRefreshClicked: uiBridge.refresh()
+    }
+
+    FilterBar {
+        onTextChangedSignal: {
+            // 后续接 ProxyModel
+            console.log("filter:", text)
+        }
     }
 
     DataTable {
+        anchors.fill: parent
         model: uiBridge.model
     }
 }

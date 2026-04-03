@@ -40,6 +40,8 @@ qt_add_qml_module(MyApp
         ui/App.qml
         ui/pages/MainPage.qml
         ui/components/DataTable.qml
+        ui/components/FilterBar.qml
+        ui/components/TopBar.qml
 )
 
 set_target_properties(MyApp PROPERTIES
